@@ -1,0 +1,58 @@
+PAGES 1
+==== PAGE 1 ====
+SHAIK APPAPURAM FIROZ 
+  +91 7416546101 | appapuramfirozforr@gmail.com |  LinkedIn | Github 
+PROFESSIONAL SUMMARY 
+Java Full Stack Developer skilled in Java, Spring Boot, React.js, MySQL, Maven, and REST API development, with hands-on experience building and 
+deploying end-to-end web applications. Proficient in backend development, database integration, object-oriented programming, and frontend-backend 
+integration. Experienced in developing AI-powered applications using Python, TensorFlow, and MobileNetV2, with additional expertise in FastAPI, 
+Docker, and cloud deployment. Strong understanding of software engineering principles, problem-solving, and building reliable, maintainable, and scalable 
+applications. 
+TECHNICAL SKILLS 
+Programming: Java, Python, SQL 
+Backend & Frameworks: Spring Boot, Maven, FastAPI 
+Frontend: React, HTML, CSS, JavaScript 
+Databases & Cloud: MySQL, Docker, Render 
+Core Skills: Object-Oriented Programming, REST APIs, Full-Stack Development, Problem Solving, AI/ML, Deep Learning, Communication 
+EXPERIENCE 
+• 
+Full Stack Java Using AI Intern | DataValley 🔗                                            April 2025 – September 2025 —  Narasaraopet, Andhra Pradesh 
+• 
+Gained hands-on experience in Java full-stack application development, focusing on backend architecture, application logic, and integration of 
+AI-powered functionalities. 
+• 
+Applied Java development concepts to understand end-to-end application workflows, frontend-backend integration, and modular software 
+design. Explored software development practices for building maintainable applications and integrating intelligent features into web-based 
+solutions. 
+PROJECTS 
+ PetalNetV2 – AI-Powered Flower Classification System | Python, TensorFlow, MobileNetV2, React, FastAPI, Docker 🔗 
+• 
+Engineered a deep learning image classification system leveraging MobileNetV2 transfer learning to identify five flower species, achieving 
+94% classification accuracy on the evaluation dataset and Optimized model performance through image preprocessing, data augmentation, and 
+fine-tuning using 224 × 224 RGB images. 
+• 
+Developed and deployed a full-stack inference application integrating a React frontend with FastAPI REST APIs, containerized using Docker 
+and hosted on Render. 
+MoneyMosaic – Full-Stack Financial Management Application | Java, Spring Boot, React, MySQL, Maven 🔗 
+• 
+Architected and developed a full-stack financial management application using Java and Spring Boot, integrating React.js for frontend 
+development and MySQL for efficient relational data management. 
+• 
+Designed and implemented backend business logic, RESTful APIs, and database operations following object-oriented programming (OOP), 
+modular architecture, and clean coding principles. Integrated frontend and backend components to deliver seamless application functionality, 
+leveraging Maven for dependency management, project configuration, and build automation. 
+CERTIFICATIONS & AWARDS 🔗 
+ 
+NPTEL Elite Certificate — Java and Python 
+ 
+DataValley Inc — Java Full Stack with AI 
+ 
+Infosys Springboard — Basics of Python 
+ 
+Hackerrank — SQL 🔗 
+ 
+Alice Soft Excellence Certification for Best Performance in Java Full Stack Development Workshop 
+EDUCATION 
+B.Tech, Information Technology — Narasaraopeta Engineering College, Narasaraopet | 2022–2026 | CGPA: 8.71 
+Intermediate — Sri Chaitanya Junior College, Chilakaluripet  |  2020–2022 | GPA: 8.81 
+SSC — St. Xavier’s High School, Chilakaluripet  |  2020 | GPA: 10 

@@ -1,0 +1,14 @@
+OncoAssist|Python|None|https://github.com/ShaikAppapuramFiroz/OncoAssist|stars=0
+MoneyMosaic|HTML|None|https://github.com/ShaikAppapuramFiroz/MoneyMosaic|stars=1
+PETALNETV2|Jupyter Notebook|None|https://github.com/ShaikAppapuramFiroz/PETALNETV2|stars=1
+ShaikAppapuramFiroz|None|None|https://github.com/ShaikAppapuramFiroz/ShaikAppapuramFiroz|stars=1
+OpenCheckAI|TypeScript|None|https://github.com/ShaikAppapuramFiroz/OpenCheckAI|stars=0
+EventEase|Java|None|https://github.com/ShaikAppapuramFiroz/EventEase|stars=0
+TO-DO-List-using-FullStack-Java|Java|None|https://github.com/ShaikAppapuramFiroz/TO-DO-List-using-FullStack-Java|stars=0
+ChatBot|HTML|None|https://github.com/ShaikAppapuramFiroz/ChatBot|stars=0
+SpamEmail_Detection|Python|None|https://github.com/ShaikAppapuramFiroz/SpamEmail_Detection|stars=0
+FullStack_studentmanagementsystem_java|HTML|None|https://github.com/ShaikAppapuramFiroz/FullStack_studentmanagementsystem_java|stars=0
+PromptEnhancer|TypeScript|None|https://github.com/ShaikAppapuramFiroz/PromptEnhancer|stars=0
+tictactoe_AndroidGame|Java|None|https://github.com/ShaikAppapuramFiroz/tictactoe_AndroidGame|stars=0
+E-Commerce|TypeScript|None|https://github.com/ShaikAppapuramFiroz/E-Commerce|stars=0
+ComicCrafterAI|HTML|None|https://github.com/ShaikAppapuramFiroz/ComicCrafterAI|stars=0

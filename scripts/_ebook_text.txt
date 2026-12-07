@@ -1,0 +1,372 @@
+PAGES 12
+==== PAGE 1 ====
+S E T U P E - B O O K
+Night Desk
+Portfolio
+Your story on an animated 3D desk. Download the template, add
+your details and publish it.
+⬇ Download the template (ZIP)
+▶ Watch the video
+
+==== PAGE 2 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+I N S I D E
+Contents
+01
+Welcome and downloads
+3
+02
+What you get
+4
+03
+A quick tour
+5
+04
+Set up with Claude
+6
+05
+The setup prompt
+7
+06
+Set it up by hand
+8
+07
+Edit your content
+9
+08
+Photos, résumé and style
+10
+09
+Publish your site
+11
+10
+Troubleshooting and licence
+12
+2
+
+==== PAGE 3 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+C H A P T E R 0 1
+Welcome and downloads
+An animated 3D developer portfolio set on a desk at night. Visitors switch on the
+lamp, power up the computer, pull books off the shelf and read your story.
+⬇ Download the template (ZIP)
+▶ Watch the video
+Template ZIP
+https://drive.google.com/file/d/1DTMBtt8rGeVvJdZSuJGsm9sS38VjN9f4/view?usp=sharing
+Video
+https://drive.google.com/file/d/1--TLlvYg7NNmwWcIBydmD9pUVf_ODbeO/view?usp=sharing
+How to use this book
+1
+Watch the video
+See the portfolio in motion before you start.
+2
+Download and unzip
+You get the full source code, sample content and setup instructions.
+3
+Choose a path
+Let Claude set it up for you (chapter 4), or edit it yourself (chapter 6).
+4
+Publish
+Put it online with a free Vercel account (chapter 9).
+CONTENTS
+3
+
+==== PAGE 4 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+C H A P T E R 0 2
+What you get
+Feature
+What visitors can do
+3D night desk
+Scroll to zoom into the monitor
+Lamp and pull-cord
+Switch the lights off and open the menu
+Computer
+Shuts down with the lamp; click to power on
+Six 3D books
+Pull one out and read that section
+Résumé
+Opens on the 3D screen with a Download button
+Draggable objects
+Move the mug, plant, mouse and books
+“Debug Run”
+A small platform game on the monitor
+Roadmap
+Your career drawn as a road while scrolling
+Contact desk
+Drag items, copy your email, open profiles
+Mobile layout
+Phone-friendly versions of the page
+Built with React 19, TypeScript, Vite, Three.js (react-three-fiber), GSAP and Lenis.
+Résumé on the 3D screen
+Books open into your sections
+CONTENTS
+4
+
+==== PAGE 5 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+C H A P T E R 0 3
+A quick tour
+Case studies stack as you scroll
+Project gallery
+Contact desk with draggable items
+On a phone
+All screenshots show the sample content included in the ZIP.
+CONTENTS
+5
+
+==== PAGE 6 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+C H A P T E R 0 4
+Set up with Claude
+What you need
+Windows, macOS or Linux
+Node.js 20 or newer
+Claude Code (terminal, or the Code tab of the Claude desktop app). This needs a paid Claude plan.
+Your photo and a one-page résumé PDF
+A free Vercel account for publishing
+Steps
+1
+Unzip
+Download the ZIP and unzip it into a new folder.
+2
+Open Claude Code
+Open it inside the night-desk-portfolio folder.
+3
+Add your files
+Put your photo and résumé PDF in the my-files folder.
+4
+Paste the prompt
+Copy the prompt from the next chapter (also in PROMPT.md ) and add your details.
+5
+Review the preview
+Claude fills in your content, builds the site and shows it. Ask for any changes.
+6
+Publish
+Say yes when you are happy. You sign in to Vercel yourself.
+Always read what Claude wrote about you. Remove anything that is not true before you publish. In
+Claude chat (not Claude Code) Claude can prepare edited files, but you run the build and publish steps
+yourself.
+CONTENTS
+6
+
+==== PAGE 7 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+C H A P T E R 0 5
+The setup prompt
+Copy everything in the box, paste it into Claude Code and fill in your details. Leave a line empty if the
+answer is already in your résumé. If copying from the PDF changes the line breaks, copy it from
+PROMPT.md instead.
+Set up this portfolio template with my details.
+Read CLAUDE.md and SETUP-GUIDE.md in this folder first and follow them.
+My photo and résumé PDF are in the my-files folder.
+Rules:
+- Use only the facts I give you or that are in my résumé. Never invent jobs, numbers,
+  awards or links. If something is missing, ask me, or hide that item.
+- Edit src/data.ts and the files in public/. Don't redesign anything unless I ask.
+- Install, build, start a preview and check desktop and phone sizes.
+- Don't publish until I say yes.
+My details:
+Name:
+Job title:
+City and country:
+Email:
+LinkedIn URL:
+GitHub URL:
+Short intro:
+Main technologies:
+4 results with numbers:
+2-3 case studies (problem, what I did, result):
+Jobs and education:
+Projects (name, description, tech, repo link):
+Career milestones (year, title, place, one line):
+Award (or none):
+What roles I'm open to:
+CONTENTS
+7
+
+==== PAGE 8 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+C H A P T E R 0 6
+Set it up by hand
+npm install
+npm run dev
+Open the address it prints (usually http://localhost:5173). Changes appear as you save.
+1. Edit src/data.ts (chapter 7)
+2. Replace the files in public/ (chapter 8)
+3. Run npm run build , then npm run preview
+4. Publish (chapter 9)
+Collect this first
+Name, job title, city and time zone
+Email, LinkedIn URL, GitHub URL
+One or two sentences introducing yourself
+About 5 main technologies
+4 results with numbers, for example “40% faster loading”
+2 or 3 case studies: problem, what you did, result
+Jobs and education
+2 projects with repository links
+Up to 8 career milestones
+Skills grouped by area
+A square photo, 600×600 or larger
+Your résumé as a one-page PDF
+CONTENTS
+8
+
+==== PAGE 9 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+C H A P T E R 0 7
+Edit your content
+All your text is in one file: src/data.ts .
+Block
+Controls
+Keep in mind
+profile
+Name, role, location, links, intro
+Time zone like Asia/Kolkata
+site
+Tab title, search and link-preview text, address
+Set url after first publish
+signature
+Handwritten signature
+Short names look best
+copy
+Headlines, intros, desk note, year
+One sentence each
+about
+“About me” pages and award
+award: "" hides it
+screenCode
+Code typed on the monitor
+3 short entries
+metrics
+The big numbers
+Exactly 4
+caseStudies
+Selected work
+3 ideal; 5 diagram steps; unique id
+experience
+Book pages
+First entry is your main job
+projects
+Project gallery
+image: "" shows a chat mock-up
+moreRepos
+“More on GitHub” card
+About 4
+bookCovers
+Book titles and colours
+Don't rename the keys
+journey
+Roadmap
+8 entries looks best
+skills
+Skills
+5 groups
+Book pages have a fixed size, so shorten any text that is cut off. Never publish sample numbers or made-
+up experience as your own.
+CONTENTS
+9
+
+==== PAGE 10 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+C H A P T E R 0 8
+Photos, résumé and style
+Files to replace in public/
+File
+What it is
+Size
+resume.pdf
+Your résumé
+1 page
+images/resume-page.png
+Picture of that page, shown on the 3D screen
+script below
+images/profile.png
+Your photo
+square
+images/project-sample.png
+Project screenshot
+1280×800
+favicon.png
+Browser tab icon
+128×128
+og-image.png
+Link preview image
+1200×630
+Make the résumé picture from your PDF (needs Python):
+pip install pymupdf
+python scripts/resume_to_image.py
+No Python? Export page 1 of the PDF as a PNG and save it with that name.
+Change the look
+Colours: variables at the top of src/index.css ( --bg , --warm , --cool , --mint )
+Fonts: the Google Fonts link in index.html and the --font-… variables
+Signature style: the font in src/signature.ts
+3D scene: public/models/night-desk.glb opens in Blender. Keep the object names, because the
+code finds objects by name.
+CONTENTS
+10
+
+==== PAGE 11 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+C H A P T E R 0 9
+Publish your site
+Vercel
+npx vercel login
+npx vercel --prod
+Accept the detected Vite settings. Copy your new address into site.url in src/data.ts , then run
+npx vercel --prod again so link previews work.
+Netlify
+Run npm run build , then drag the dist folder onto app.netlify.com/drop.
+Before you publish
+No “Alex Carter”, “Example” or “your-handle” text is left
+Every number and job is true
+The résumé opens and downloads
+All links work
+Checked on a phone
+You are happy for your résumé, including any phone number in it, to be public
+CONTENTS
+11
+
+==== PAGE 12 ====
+NIGHT DESK PORTFOLIO
+SETUP E-BOOK
+C H A P T E R 1 0
+Troubleshooting and licence
+Problem
+Fix
+npm is not recognised
+Install Node.js, then reopen the terminal
+Blank 3D area
+Update the browser and graphics driver; try Chrome or Edge
+Old content still shows
+Hard refresh (Ctrl+Shift+R / Cmd+Shift+R)
+Old résumé on the 3D screen
+Run scripts/resume_to_image.py again
+Text cut off in a book
+Shorten it in src/data.ts
+Build fails after an edit
+Check for a missing comma or quote at the line in the error
+No link preview image
+Set site.url and publish again
+Slow on old phones
+Normal for 3D; effects are already reduced on small screens
+Licence
+You may use and change this template for your own portfolio or a client's portfolio, and publish the
+finished website. You may not resell, share or publish the template or its source code, changed or
+unchanged. The full text is in LICENSE.txt . The template is provided as is, without warranty. Third-
+party libraries and fonts keep their own licences.
+⬇ Download the template (ZIP)
+▶ Watch the video
+CONTENTS
+12
