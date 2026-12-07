@@ -132,6 +132,7 @@ function useFaces(): Face[] {
             <h4>Let's build something.</h4>
             <ul className="pg__contact">
               <li><span>Email</span>{profile.links.email}</li>
+              <li><span>Phone</span>{profile.links.phone}</li>
               <li><span>LinkedIn</span>{linkedinHandle}</li>
               <li><span>GitHub</span>{githubHandle}</li>
               <li><span>Based in</span>{profile.location}</li>

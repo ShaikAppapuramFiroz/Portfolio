@@ -625,6 +625,7 @@ export default function App() {
             </p>
             <ul className="contact__list fade-up">
               <li><span>Email</span><a href={`mailto:${profile.links.email}`}>{profile.links.email}</a></li>
+              <li><span>Phone</span><a href={`tel:${profile.links.phone.replace(/\s+/g, "")}`}>{profile.links.phone}</a></li>
               <li><span>LinkedIn</span><a href={profile.links.linkedin} target="_blank" rel="noopener">{linkedinHandle}</a></li>
               <li><span>GitHub</span><a href={profile.links.github} target="_blank" rel="noopener">{githubHandle}</a></li>
             </ul>

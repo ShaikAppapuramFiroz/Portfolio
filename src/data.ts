@@ -7,7 +7,7 @@
 export const profile = {
   name: "Shaik Appapuram Firoz",
   first: "Firoz",
-  role: "Java Full Stack Developer",
+  role: "Java Full Stack Developer · Software Engineer",
   stack: ["Java", "Spring Boot", "React", "Python", "MySQL"],
   location: "Chilakaluripeta, India",
   /** IANA time zone, e.g. "Asia/Kolkata", "Europe/London", "America/New_York" */
@@ -20,6 +20,7 @@ export const profile = {
     github: "https://github.com/ShaikAppapuramFiroz",
     linkedin: "https://www.linkedin.com/in/shaik-appapuram-firoz-816621298/",
     email: "appapuramfirozforr@gmail.com",
+    phone: "+91 7416546101",
     /** A PDF inside public/. Also replace public/images/resume-page.png */
     resume: "/resume.pdf",
   },
@@ -28,9 +29,9 @@ export const profile = {
 /** Meta tags (browser tab, search results, link previews). */
 export const site = {
   url: "",
-  title: "Shaik Appapuram Firoz · Java Full Stack Developer",
+  title: "Shaik Appapuram Firoz · Java Full Stack & AIML Developer",
   description:
-    "Java Full Stack Developer in Chilakaluripeta, India. Spring Boot, React, MySQL, and AI/ML apps including PetalNetV2 and MoneyMosaic.",
+    "Java Full Stack Developer and AIML developer in Chilakaluripeta, India. Spring Boot, React, MySQL, and AI apps including PetalNetV2 and MoneyMosaic.",
 };
 
 /** Signature shown in the header, loading screen and book covers.
@@ -55,7 +56,7 @@ export const copy = {
   skillsHeading: "What I reach for.",
   contactIntro:
     "Everything about me is on this desk. Drag things around, open the résumé, take my card or stamp your way to LinkedIn.",
-  deskNote: "Open to Java Full Stack, Software Engineer & AIML roles",
+  deskNote: "Open to Java Full Stack, Software Engineer, AIML & AI/ML roles",
   deskNoteSmall: "Remote · Chilakaluripeta",
   photoCaption: "Chilakaluripeta, 2026",
   year: "2026",
@@ -65,7 +66,7 @@ export const copy = {
 export const about = {
   paragraphs: [
     "Java Full Stack Developer skilled in Java, Spring Boot, React.js, MySQL and REST APIs, with hands-on work building and deploying end-to-end web apps. I also build AI-powered applications with Python, TensorFlow, FastAPI and Docker.",
-    "I am a B.Tech Information Technology student at Narasaraopeta Engineering College (2022–2026). I interned at DataValley on Java full stack with AI, and I am treasurer of my college ACM Student Chapter.",
+    "I am a B.Tech Information Technology student at Narasaraopeta Engineering College (2022–2026). I interned at DataValley on Java full stack with AI and trained at Intel Unnati Labs, and I am treasurer of my college ACM Student Chapter.",
   ],
   values: [
     "Ship a working path: UI, API, database and deploy.",
@@ -74,7 +75,7 @@ export const about = {
     "Keep learning: Spring Boot, React, and AI integration.",
   ],
   /** Set to "" to hide */
-  award: "NPTEL Elite — Java and Python",
+  award: "Alice Soft Excellence — Best Performance, Java Full Stack Development Workshop",
 };
 
 /** The code that types itself on the 3D monitor. Keep values short. */
@@ -135,18 +136,18 @@ export const caseStudies: CaseStudy[] = [
     id: "moneymosaic",
     tag: "Java · Full stack",
     title: "Track expenses with a real backend.",
-    summary: "A financial management app with sign-in, REST APIs and MySQL persistence.",
+    summary: "An expense tracker with sign-in, REST APIs and MySQL persistence.",
     problem: "Personal expense data needs a secure place to live, with create, read, update, delete and filters — not a spreadsheet.",
     approach: [
       "Designed backend business logic and REST APIs in Java and Spring Boot",
-      "Stored expenses in MySQL and wired the UI to those APIs",
-      "Used Maven for dependencies, configuration and builds",
+      "Stored expenses in MySQL and wired the Thymeleaf and Bootstrap UI to those APIs",
+      "Used Spring Security for sign-up and sign-in, and Maven for dependency management",
     ],
     result: [
       { value: "CRUD", label: "expense operations" },
       { value: "Auth", label: "sign-up and sign-in" },
     ],
-    stack: ["Java", "Spring Boot", "React", "MySQL", "Maven"],
+    stack: ["Java", "Spring Boot", "Spring Security", "MySQL", "Maven"],
     diagram: [
       { label: "User", kind: "in" },
       { label: "Spring Boot", kind: "aws" },
@@ -199,7 +200,7 @@ export const experience = [
     company: "Intel Unnati Labs",
     period: "March 2025 – May 2025",
     place: "Training",
-    points: ["Built Comic Crafter AI with Python, Flask and OpenAI APIs"],
+    points: ["Built ComicCrafterAI: story prompts to comic panels with an LLM API, plus PDF export"],
   },
   {
     role: "B.Tech, Information Technology",
@@ -207,6 +208,13 @@ export const experience = [
     period: "2022 – 2026",
     place: "Narasaraopet",
     points: ["CGPA 8.71"],
+  },
+  {
+    role: "Certifications",
+    company: "NPTEL · Infosys Springboard · HackerRank",
+    period: "2025",
+    place: "Online",
+    points: ["NPTEL Elite (Java, Python) · Infosys Springboard (Python) · HackerRank (SQL)"],
   },
   {
     role: "Intermediate",
@@ -233,18 +241,28 @@ export const projects = [
     title: "MoneyMosaic",
     tag: "Java · Finance",
     description:
-      "Full-stack financial management app: Spring Boot APIs, React UI, MySQL storage and Maven builds, with authentication and expense CRUD.",
-    stack: ["Java", "Spring Boot", "React", "MySQL", "Maven"],
+      "Full-stack expense tracker with Spring Boot and Spring Security, Thymeleaf and Bootstrap UI, MySQL storage, filtering and Maven builds.",
+    stack: ["Java", "Spring Boot", "MySQL", "Maven"],
     repo: "https://github.com/ShaikAppapuramFiroz/MoneyMosaic",
     live: "",
     image: "/images/project-sample.png",
+  },
+  {
+    title: "OpenCheckAI",
+    tag: "Open source · AI tooling",
+    description:
+      "Self-hosted AI-content and plagiarism checker: RoBERTa detection plus TF-IDF, Sentence-BERT and shingling similarity, with PDF reports.",
+    stack: ["Python", "FastAPI", "Next.js", "TypeScript", "Transformers"],
+    repo: "https://github.com/ShaikAppapuramFiroz/OpenCheckAI",
+    live: "",
+    image: "",
   },
 ];
 
 /** One look per book: the 3D book on the desk and the reader's cover share it.
     Keep the keys; change titles, subtitles and colours. */
 export const bookCovers: Record<string, { title: string; sub: string; color: string }> = {
-  resume: { title: "Shaik Firoz", sub: "Java Full Stack Developer", color: "#1c2a5c" },
+  resume: { title: "Shaik Appapuram Firoz", sub: "Java Full Stack Developer", color: "#1c2a5c" },
   about: { title: "About me", sub: "Who I am and how I work", color: "#22396e" },
   work: { title: "Selected work", sub: "Problems I owned", color: "#8a6420" },
   projects: { title: "Projects", sub: "Built after hours", color: "#7a2a22" },
@@ -258,18 +276,18 @@ export const journey = [
   { year: "2020", title: "SSC", place: "St. Xavier's High School", text: "Finished school in Chilakaluripet with a GPA of 10.", tag: "Education" },
   { year: "2022", title: "Intermediate", place: "Sri Chaitanya Junior College", text: "Completed intermediate studies (GPA 8.81), then joined engineering.", tag: "Education" },
   { year: "2022", title: "B.Tech, Information Technology", place: "Narasaraopeta Engineering College", text: "Started a four-year IT degree. Current CGPA 8.71.", tag: "College" },
-  { year: "2025", title: "AI Developer Trainee", place: "Intel Unnati Labs", text: "Built Comic Crafter AI with Python, Flask and OpenAI APIs.", tag: "Training" },
+  { year: "2025", title: "AI Developer Trainee", place: "Intel Unnati Labs", text: "Built ComicCrafterAI, turning story prompts into comic panels with an LLM API and PDF export.", tag: "Training" },
   { year: "2025", title: "Java Full Stack intern", place: "DataValley", text: "Six months on Java, Spring, APIs, databases and AI features.", tag: "Internship" },
   { year: "2025", title: "NPTEL Elite", place: "NPTEL", text: "Elite certificates in Java and Python.", tag: "Certification" },
   { year: "2026", title: "PetalNetV2", place: "Personal", text: "Shipped a five-class flower model at 94% accuracy with FastAPI, React and Docker.", tag: "Building" },
-  { year: "Next", title: "Your team?", place: "Java Full Stack · AIML", text: "Open to Java Full Stack, Software Engineer and AIML roles.", tag: "Open to work" },
+  { year: "Next", title: "Your team?", place: "Java Full Stack · Software Engineer · AIML · AI/ML", text: "Open to Java Full Stack, Software Engineer, AIML and AI/ML roles.", tag: "Open to work" },
 ];
 
 export const moreRepos = [
-  { name: "OpenCheckAI", note: "Local AI-content and plagiarism checks" },
-  { name: "OncoAssist", note: "Academic XGBoost demo on clinical-style data" },
-  { name: "ComicCrafterAI", note: "Story prompts to comic panels with Flask" },
+  { name: "OncoAssist", note: "Bladder-cancer type prediction with XGBoost and Streamlit" },
+  { name: "ComicCrafterAI", note: "Story prompts to comic panels with LLMs and image models" },
   { name: "EventEase", note: "Java event-management system" },
+  { name: "SpamEmail_Detection", note: "Flask app that classifies email as spam or ham" },
 ];
 
 export const skills = [
